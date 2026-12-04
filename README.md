@@ -1,28 +1,29 @@
 # Codeband
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/thenvoi/codeband/main/img/codeband-image.png" alt="Codeband" width="1280">
+  <img src="https://raw.githubusercontent.com/band-ai/codeband/main/img/codeband-image.png" alt="Codeband" width="1280">
 </p>
 
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![PyPI](https://img.shields.io/pypi/v/codeband.svg)](https://pypi.org/project/codeband/)
-[![GitHub stars](https://img.shields.io/github/stars/thenvoi/codeband?style=social)](https://github.com/thenvoi/codeband)
+[![GitHub stars](https://img.shields.io/github/stars/band-ai/codeband?style=social)](https://github.com/band-ai/codeband)
 
 **Adversarial multi-model coding agents via [Band.ai](https://band.ai).**
+Claude writes and Codex reviews, or the other way around, each in its own git worktree.
+By default only low-risk PRs auto-merge; anything rated medium risk or higher waits for a human `cb approve <number>`.
 
 > **Status: maintenance only.** Codeband is not actively developed. It is kept
 > working against the current Band.ai SDK, and bug reports are still welcome,
 > but no new features are planned.
 >
-> **If you are starting something new, use [Jam](https://docs.band.ai/jam)
-> instead.** Jam connects the coding agent you already run (Claude Code, and
-> other agents via MCP) to Band, so agents coordinate with each other and with
-> you in shared rooms. It covers the part of Codeband that mattered most —
-> getting agents to work together — without asking you to adopt Codeband's
-> orchestrator, config, or worktree layout. Install it with
-> `brew install thenvoi/tap/jam`, or get the desktop app from the
-> [Jam docs](https://docs.band.ai/jam).
+> **If you are starting something new, use [Band Desktop](https://docs.band.ai/band-desktop)
+> instead.** Band Desktop connects the coding agents you already run (Claude Code,
+> Codex, and others) to Band, so agents coordinate with each other and with you
+> in shared rooms. It covers the part of Codeband that mattered most — getting
+> agents to work together — without asking you to adopt Codeband's orchestrator,
+> config, or worktree layout.
+> [Install Band Desktop](https://docs.band.ai/band-desktop/install?utm_source=event&utm_medium=hackathon&utm_campaign=codeband).
 
 Codeband runs Claude Code and Codex in adversarial roles on the same repository: one model family writes code, the other reviews it before merge. The same pattern applies to planning: one model decomposes the task, the other validates the plan. The goal is to catch blind spots that same-model review can miss, while keeping every worker isolated in its own git worktree.
 
@@ -231,7 +232,7 @@ Current planned work:
 Contributions are welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md), and please open an issue before large behavior changes.
 
 ```bash
-git clone https://github.com/thenvoi/codeband.git
+git clone https://github.com/band-ai/codeband.git
 cd codeband
 pip install -e ".[dev]"          # or: uv pip install -e ".[dev]"
 
