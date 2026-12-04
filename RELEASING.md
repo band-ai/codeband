@@ -17,7 +17,7 @@ Done once by a maintainer with admin access to the `Band` PyPI org.
    — the first successful publish creates it under the org).
 3. Fill in:
    - **PyPI Project Name**: `codeband`
-   - **Owner**: `thenvoi`
+   - **Owner**: `band-ai`
    - **Repository name**: `codeband`
    - **Workflow name**: `publish.yml`
    - **Environment name**: `release`
@@ -28,7 +28,7 @@ under the project's **Publishing** tab.
 
 ## One-time setup (GitHub side)
 
-Done once on the `thenvoi/codeband` repo.
+Done once on the `band-ai/codeband` repo.
 
 1. Settings → Environments → **New environment** → name it `release`.
 2. (Optional, recommended) Restrict the environment to protected tags matching
@@ -75,7 +75,7 @@ bundled via `[tool.setuptools.package-data]`.
   Fix: delete the bad tag (`git tag -d vX.Y.Z && git push origin
   :refs/tags/vX.Y.Z`), align the versions, re-tag.
 - **OIDC rejected by PyPI** — confirm the Trusted Publisher entry matches
-  exactly: owner `thenvoi`, repo `codeband`, workflow `publish.yml`,
+  exactly: owner `band-ai`, repo `codeband`, workflow `publish.yml`,
   environment `release`. Re-run the failed job from the Actions tab.
 - **Bad release shipped** — you can `yank` a release on PyPI (hides from
   default `pip install`, keeps it for pinned installs). You cannot delete a

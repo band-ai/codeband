@@ -8,8 +8,9 @@ This project is currently in alpha. Until the first stable release, minor versio
 
 - Codeband is now in **maintenance only**: it is kept working against the current
   Band.ai SDK, but no new features are planned. New projects should use
-  [Jam](https://docs.band.ai/jam), which connects Claude Code (and other agents
-  via MCP) to Band without adopting Codeband's orchestrator.
+  [Band Desktop](https://docs.band.ai/band-desktop) (formerly Jam), which connects
+  Claude Code, Codex, and other coding agents to Band without adopting Codeband's
+  orchestrator.
 - Updated to band-sdk 3.0.0 (from 0.2.8). Required changes:
   - Replaced the retired `thenvoi_rest` REST client with `band.client.rest`
     (and `band_rest` for the few types that wrapper does not re-export).

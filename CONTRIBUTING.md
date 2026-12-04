@@ -5,7 +5,7 @@ Thanks for taking the time to improve Codeband. This project is early-stage, so 
 **Before you start:** Codeband is in maintenance only — it is kept working against
 the current Band.ai SDK, but no new features are planned. Bug fixes, compatibility
 updates, and doc corrections are welcome; larger feature work is better directed at
-[Jam](https://docs.band.ai/jam), which is where agent-to-agent coordination on Band
+[Band Desktop](https://docs.band.ai/band-desktop), which is where agent-to-agent coordination on Band
 is developed now.
 
 ## Good First Contributions
@@ -23,7 +23,7 @@ For larger behavior changes, open an issue first so we can agree on the shape be
 ## Development Setup
 
 ```bash
-git clone https://github.com/thenvoi/codeband.git
+git clone https://github.com/band-ai/codeband.git
 cd codeband
 python -m venv .venv
 source .venv/bin/activate
